@@ -1,0 +1,1 @@
+pyyaml>=6.0   # optional: only needed if you use --config

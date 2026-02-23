@@ -1,0 +1,67 @@
+# notion-to-obsidian — Example configuration
+# Copy this file to config.yml and customize it for your own vault.
+
+# ── Templates to delete (Notion built-in pages you don't need) ────
+templates_to_delete:
+  - Christmas Party Planner
+  - Life Planner Template
+  - Blog Post
+  - People
+  - Home
+  - Getting Started
+
+# ── Category structure ─────────────────────────────────────────────
+# Define how you want your vault organized.
+# Each category gets a numbered prefix folder and an auto-generated
+# index page with a Dataview table.
+#
+# "folder" : the folder name that will be created in the vault root
+# "items"  : top-level pages/folders to move into that category
+#
+# Items can be either folder names OR standalone .md file names
+# (without the .md extension). Both are handled automatically.
+categories:
+  - folder: "01-Work"
+    items:
+      - My Company
+      - Side Project
+      - Work Journal
+
+  - folder: "02-Learning"
+    items:
+      - Programming
+      - Interview Prep
+      - System Design
+      - Algorithms
+      - AI Notes
+
+  - folder: "03-School"
+    items:
+      - Graduate School
+      - Thesis
+
+  - folder: "04-Personal"
+    items:
+      - Personal Planning
+      - Journal
+      - English Learning
+      - Summer Plan
+
+  - folder: "05-Finance"
+    items:
+      - Wealth Management
+      - Ledger
+
+  - folder: "06-Hobbies"
+    items:
+      - Reading
+      - Guitar
+      - Piano
+      - Photography
+      - Movies
+      - Music History
+
+  - folder: "07-Projects"
+    items:
+      - Web Scraper
+      - P2P Streaming

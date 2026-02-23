@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+config.yml        # your personal config (use config.example.yml as template)
+.DS_Store
